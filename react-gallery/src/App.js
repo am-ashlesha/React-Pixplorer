@@ -23,7 +23,7 @@ function App() {
 
   return (
     <div className="p-6">
-      <h1 className="text-3xl font-bold text-center text-purple-600 mb-6">Pixabay Image Search</h1>
+      <h1 className="text-3xl font-bold text-center text-purple-600 mb-6">Pixplorer</h1>
       
       <div className="flex justify-center mb-6">
         <input
